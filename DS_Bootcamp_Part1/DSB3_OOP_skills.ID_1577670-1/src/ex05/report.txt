@@ -1,0 +1,3 @@
+Report:
+
+We made 12 observations by tossing a coin: five were tails and seven were heads. The probabilities are 41.67% and 58.33%, respectively. Our forecast is that the next 3 observations will be: one tail and two heads.

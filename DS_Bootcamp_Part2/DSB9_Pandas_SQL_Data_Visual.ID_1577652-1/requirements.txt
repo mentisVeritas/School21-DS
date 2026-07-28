@@ -1,0 +1,7 @@
+# Minimal deps for notebooks (Plotly in Jupyter needs nbformat for fig.show())
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.13
+plotly>=5.18
+nbformat>=4.2.0
+ipython>=8.0

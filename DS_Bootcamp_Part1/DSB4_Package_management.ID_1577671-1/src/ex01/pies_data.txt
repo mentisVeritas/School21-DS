@@ -1,0 +1,5 @@
+Apple, 45
+Banana, 72
+Cherry, 38
+Date, 91
+Elderberry, 54
